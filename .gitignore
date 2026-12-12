@@ -1,0 +1,33 @@
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js and Vite
+node_modules/
+dist/
+dist-ssr/
+
+# Logs and test output
+*.log
+coverage/
+.coverage
+htmlcov/
+
+# Editor and operating-system files
+/.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
